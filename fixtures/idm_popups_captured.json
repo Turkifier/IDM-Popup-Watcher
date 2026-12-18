@@ -1,0 +1,90 @@
+[
+    {
+        "process":  "IDMan",
+        "title":  "",
+        "windowClass":  "#32770",
+        "width":  938,
+        "height":  524,
+        "style":  "0x9488004C",
+        "exStyle":  "0x00050008",
+        "children":  [
+                         {
+                             "id":  0,
+                             "controlClass":  "Shell Embedding",
+                             "text":  "",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  0,
+                             "controlClass":  "Shell DocObject View",
+                             "text":  "",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  0,
+                             "controlClass":  "Internet Explorer_Server",
+                             "text":  "",
+                             "enabled":  true
+                         }
+                     ]
+    },
+    {
+        "process":  "IDMan",
+        "title":  "Internet Download Manager 6.43",
+        "windowClass":  "#32770",
+        "width":  414,
+        "height":  143,
+        "style":  "0x94C803C5",
+        "exStyle":  "0x00010101",
+        "children":  [
+                         {
+                             "id":  6,
+                             "controlClass":  "Button",
+                             "text":  "\u0026Yes",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  7,
+                             "controlClass":  "Button",
+                             "text":  "\u0026No",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  65535,
+                             "controlClass":  "Static",
+                             "text":  "You have 26 days left to use Internet Download Manager. Do you want to register your copy of IDM now?",
+                             "enabled":  true
+                         }
+                     ]
+    }
+,
+    {
+        "process":  "IDMan",
+        "title":  "Internet Download Manager",
+        "windowClass":  "#32770",
+        "width":  407,
+        "height":  149,
+        "style":  "0x94C80347",
+        "exStyle":  "0x00010108",
+        "children":  [
+                         {
+                             "id":  2,
+                             "controlClass":  "Button",
+                             "text":  "OK",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  20,
+                             "controlClass":  "Static",
+                             "text":  "",
+                             "enabled":  true
+                         },
+                         {
+                             "id":  65535,
+                             "controlClass":  "Static",
+                             "text":  "IDM has not been registered for 30 days. Trial period is over.",
+                             "enabled":  true
+                         }
+                     ]
+    }
+]

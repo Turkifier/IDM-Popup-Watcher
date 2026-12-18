@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.pdb
+*.log
+*.png
+*.jpg
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
