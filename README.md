@@ -1,6 +1,6 @@
-# Win32 Popup Watcher
+# IDM Popup Watcher
 
-Lightweight, single-file C# 5.0 background utility that watches for specific Win32 `#32770` dialogs via `SetWinEventHook` and sends standard window messages (`WM_COMMAND`, `WM_CLOSE`, or `ShowWindow`) using rules defined in `PopupRuleEngine`.
+Lightweight, single-file C# 5.0 background utility that watches for specific IDM `#32770` dialogs via `SetWinEventHook` and sends standard window messages (`WM_COMMAND`, `WM_CLOSE`, or `ShowWindow`) using rules defined in `PopupRuleEngine`.
 
 - Does **not** include third-party binaries, patch executables, inject into process memory, or modify registry keys.
 - Compiles on Windows with the built-in .NET Framework 4.x `csc.exe` (no external packages).
